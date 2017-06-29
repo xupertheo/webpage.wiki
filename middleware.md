@@ -1,1 +1,0 @@
-This part of the wiki will contain information about the middleware
